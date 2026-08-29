@@ -37,7 +37,7 @@ const FILES_TO_CACHE = [
   "assets/16625124-231a-4f8a-9f9c-db3adf0910d1.jpg",
   "assets/car_zil_photo42.jpg",
   "assets/rental_goods_20_20240604163847216001.jpg",
-  "assets/img-map_taxi01.gif",
+  "assets/img-map_taxi01.jpg",
   "assets/4aabc3e9-ab43-4612-a357-9464521b63db.png",
   "assets/car_zil_photo10.jpg",
   "assets/2508291426523101794201817455611994-600x337.jpg",
