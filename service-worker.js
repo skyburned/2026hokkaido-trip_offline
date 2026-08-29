@@ -50,7 +50,6 @@ const FILES_TO_CACHE = [
   "docs/羊蹄山真狩露營地預約完成.pdf",
   "docs/北海道逍遙遊租車收據02.pdf",
   "docs/南幌溫泉營地預約完成.pdf",
-  "docs/羊蹄山自然公園真狩露營場預約書.pdf"
 ];
 
 self.addEventListener("install", (event) => {
